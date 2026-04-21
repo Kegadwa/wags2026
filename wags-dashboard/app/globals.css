@@ -1,0 +1,77 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --primary: #1E3A8A;
+    --secondary: #2563EB;
+    --accent: #3B82F6;
+    --light-blue: #DBEAFE;
+    --background: #F9FAFB;
+    --card: #FFFFFF;
+    --border: #E5E7EB;
+    --text-primary: #111827;
+    --text-secondary: #6B7280;
+    --text-muted: #9CA3AF;
+    --dark-bg: #0F172A;
+    --dark-card: #1E293B;
+    --dark-border: #334155;
+    --success: #2563EB;
+    --warning: #9CA3AF;
+    --error: #374151;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    background: var(--background);
+    color: var(--text-primary);
+    font-family: 'Inter', system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  input, select, textarea {
+    @apply border border-gray-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition;
+  }
+
+  button:disabled { @apply opacity-50 cursor-not-allowed; }
+}
+
+@layer components {
+  .card {
+    @apply bg-card rounded-xl shadow-sm border border-border p-6;
+  }
+
+  .btn-primary {
+    @apply bg-secondary text-white px-4 py-2 rounded-lg text-sm font-medium
+           hover:bg-primary active:bg-primary transition disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .btn-secondary {
+    @apply bg-card text-text-primary px-4 py-2 rounded-lg text-sm font-medium border border-border
+           hover:bg-background active:bg-gray-100 transition;
+  }
+
+  .btn-danger {
+    @apply bg-error text-white px-4 py-2 rounded-lg text-sm font-medium
+           hover:bg-gray-600 transition;
+  }
+
+  .badge {
+    @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium;
+  }
+
+  .stat-card {
+    @apply card flex flex-col gap-1;
+  }
+
+  .sidebar-link {
+    @apply flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm font-medium
+           text-text-secondary hover:bg-light-blue hover:text-secondary transition;
+  }
+
+  .sidebar-link.active {
+    @apply bg-secondary text-white hover:bg-primary hover:text-white;
+  }
+}

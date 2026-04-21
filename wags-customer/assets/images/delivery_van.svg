@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+  <!-- Van body -->
+  <rect x="6" y="12" width="36" height="20" rx="2" fill="#2196F3" stroke="#1565C0" stroke-width="1"/>
+  
+  <!-- Van cabin -->
+  <rect x="6" y="12" width="12" height="8" rx="1" fill="#1565C0"/>
+  
+  <!-- Windows -->
+  <rect x="8" y="14" width="4" height="4" rx="0.5" fill="#4DD0E1" opacity="0.7"/>
+  <rect x="14" y="14" width="4" height="4" rx="0.5" fill="#4DD0E1" opacity="0.7"/>
+  <rect x="22" y="14" width="8" height="6" rx="0.5" fill="#4DD0E1" opacity="0.5"/>
+  <rect x="32" y="14" width="8" height="6" rx="0.5" fill="#4DD0E1" opacity="0.5"/>
+  
+  <!-- Door line -->
+  <line x1="18" y1="12" x2="18" y2="32" stroke="#1565C0" stroke-width="0.5"/>
+  
+  <!-- Front bumper -->
+  <rect x="6" y="30" width="36" height="2" rx="1" fill="#0D47A1"/>
+  
+  <!-- Wheels -->
+  <circle cx="12" cy="34" r="3" fill="#424242" stroke="#212121" stroke-width="0.5"/>
+  <circle cx="36" cy="34" r="3" fill="#424242" stroke="#212121" stroke-width="0.5"/>
+  
+  <!-- Wheel rims -->
+  <circle cx="12" cy="34" r="1.5" fill="none" stroke="#757575" stroke-width="0.5"/>
+  <circle cx="36" cy="34" r="1.5" fill="none" stroke="#757575" stroke-width="0.5"/>
+  
+  <!-- Headlight -->
+  <circle cx="8" cy="28" r="1.5" fill="#FFEB3B"/>
+  
+  <!-- Direction indicator (arrow pointing up) -->
+  <polygon points="24,4 20,10 28,10" fill="#FF5722"/>
+</svg>
